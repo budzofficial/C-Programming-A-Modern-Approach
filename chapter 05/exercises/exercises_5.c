@@ -1,4 +1,4 @@
-/* Name: Exercises 6
+/* Name: Exercises 5 
  * Description: C Programming: A Modern Approach
  * Author: budzofficial
  */
