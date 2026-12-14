@@ -1,6 +1,6 @@
 /* Name: Pun Program
  * Description: C Programming: A Modern Approach
- * Author: budzofficial
+ * Author: K. N. King
  */
 
 #include <stdio.h>
